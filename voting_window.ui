@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VotingWindow</class>
+ <widget class="QMainWindow" name="VotingWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>560</width>
+    <height>622</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Lab 1 - Voting Application</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>12</number>
+    </property>
+    <property name="leftMargin">
+     <number>34</number>
+    </property>
+    <property name="topMargin">
+     <number>26</number>
+    </property>
+    <property name="rightMargin">
+     <number>34</number>
+    </property>
+    <property name="bottomMargin">
+     <number>24</number>
+    </property>
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="styleSheet">
+       <string>font-size: 22pt; font-weight: bold; color: #203864; padding: 8px;</string>
+      </property>
+      <property name="text">
+       <string>VOTING APPLICATION</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="idLayout">
+      <item>
+       <widget class="QLabel" name="idLabel">
+        <property name="styleSheet">
+         <string>font-size: 13pt; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>ID</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="idInput">
+        <property name="maxLength">
+         <number>20</number>
+        </property>
+        <property name="placeholderText">
+         <string>Enter your unique ID</string>
+        </property>
+        <property name="clearButtonEnabled">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="candidateTitleLabel">
+      <property name="styleSheet">
+       <string>font-size: 14pt; font-weight: bold; padding-top: 8px;</string>
+      </property>
+      <property name="text">
+       <string>CANDIDATES</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="candidateLayout">
+      <property name="leftMargin">
+       <number>115</number>
+      </property>
+      <item>
+       <widget class="QRadioButton" name="janeRadioButton">
+        <property name="styleSheet">
+         <string>font-size: 13pt; padding: 4px;</string>
+        </property>
+        <property name="text">
+         <string>Jane</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QRadioButton" name="johnRadioButton">
+        <property name="styleSheet">
+         <string>font-size: 13pt; padding: 4px;</string>
+        </property>
+        <property name="text">
+         <string>John</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QPushButton" name="submitVoteButton">
+      <property name="styleSheet">
+       <string>QPushButton { background-color: #D9D9D9; color: #202020; font-size: 14pt; padding: 8px; border: 1px solid #AAAAAA; border-radius: 4px; } QPushButton:hover { background-color: #C5D6EA; } QPushButton:pressed { background-color: #A9BED8; }</string>
+      </property>
+      <property name="text">
+       <string>SUBMIT VOTE</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="statusLabel">
+      <property name="text">
+       <string>Enter your ID and select a candidate.</string>
+      </property>
+      <property name="wordWrap">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="resultsTitleLabel">
+      <property name="styleSheet">
+       <string>font-size: 13pt; font-weight: bold; color: #203864; padding-top: 8px;</string>
+      </property>
+      <property name="text">
+       <string>CURRENT RESULTS</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QGridLayout" name="resultsLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="janeNameLabel">
+        <property name="text">
+         <string>Jane</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLabel" name="johnNameLabel">
+        <property name="text">
+         <string>John</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="janeCountLabel">
+        <property name="styleSheet">
+         <string>font-size: 20pt; color: #203864;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLabel" name="johnCountLabel">
+        <property name="styleSheet">
+         <string>font-size: 20pt; color: #203864;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0" colspan="2">
+       <widget class="QLabel" name="totalTextLabel">
+        <property name="text">
+         <string>Total Votes</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0" colspan="2">
+       <widget class="QLabel" name="totalCountLabel">
+        <property name="styleSheet">
+         <string>font-size: 20pt; font-weight: bold; color: #203864;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QPushButton" name="refreshButton">
+      <property name="text">
+       <string>Refresh Totals</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="footerLabel">
+      <property name="styleSheet">
+       <string>color: #666666; font-size: 9pt;</string>
+      </property>
+      <property name="text">
+       <string>Each ID can vote once. Votes are saved automatically.</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>560</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
